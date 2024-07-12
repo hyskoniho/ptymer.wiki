@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Welcome to the official PTymer Wiki!</h1>
+  <h2>Welcome to the official PTymer Wiki!</h1>
 </div>
 
 **PTymer** is a Python package designed to help developers manage and monitor the runtime of their code. With features like timers and countdowns, it allows accurate measurement of execution times and setting time-based triggers.
