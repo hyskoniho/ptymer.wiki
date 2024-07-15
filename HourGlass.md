@@ -57,7 +57,8 @@ The HourGlass class offers functions to start, stop, and mark specific times dur
 Example usage of the functions:
 
 ```python
-my_hg.start(seconds=60, visibility=True)
+my_hg = HourGlass(seconds=60, visibility=True)
+my_hg.start()
 # Code to be timed
 secs = my_hg.remaining_seconds()  # Time in seconds
 time = my_hg.remaining_time()  # Time in datetime.time format
