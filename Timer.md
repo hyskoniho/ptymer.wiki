@@ -31,7 +31,7 @@ The purpose of the Timer class is to provide an intuitive interface for timing o
 
 The Timer class accepts one parameter that allow customization according to the user's needs:
 
-- `Visibility`: A boolean flag for the Timer, defines whether there will be visible output from the class steps. It is set to `False` by default.
+- `visibility`: A boolean flag for the Timer, defines whether there will be visible output from the class steps. It is set to `False` by default.
 
 Example of use with these parameters:
 ```python
