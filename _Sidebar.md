@@ -1,7 +1,7 @@
-- [Home]()
-- [Getting Started]()
+- [Home](https://github.com/hyskoniho/ptymer/wiki/)
+- [Getting Started](https://github.com/hyskoniho/ptymer/wiki/Getting-Started)
 - Classes:
-    - [Timer]()
-    - [HourGlass]()
-    - [Alarm]()
-- [Handling Parallelism]()
+    - [Timer](https://github.com/hyskoniho/ptymer/wiki/Timer)
+    - [HourGlass](https://github.com/hyskoniho/ptymer/wiki/HourGlass)
+    - [Alarm](https://github.com/hyskoniho/ptymer/wiki/Alarm)
+- [Handling Parallelism](https://github.com/hyskoniho/ptymer/wiki/Handling-Parallelism)
