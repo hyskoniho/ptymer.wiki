@@ -92,4 +92,4 @@ if __name__ == '__main__':
     # rest of your code here
 ```
 
-You can find more details of these issues on the [multiprocessing topic](https://www.google.com).
+You can find more details of these issues on the [multiprocessing topic](https://github.com/hyskoniho/ptymer/wiki/Handling-Parallelism).
