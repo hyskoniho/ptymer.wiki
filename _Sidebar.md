@@ -1,4 +1,3 @@
-# Navigation
 - [Home]()
 - [Getting Started]()
 - Classes:
