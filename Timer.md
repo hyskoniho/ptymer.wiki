@@ -51,7 +51,8 @@ The Timer class offers functions to start, stop, and mark specific times during 
 Example usage of the functions:
 
 ```python
-my_timer.start(visibility=True)
+my_timer = Timer(visibility=True)
+my_timer.start()
 # Code to be timed
 my_timer.show()  # Shows the elapsed time
 my_timer.mark('First mark!')  # Marks a point in time
