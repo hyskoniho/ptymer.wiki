@@ -67,7 +67,7 @@ import ptymer
 tm = ptymer.Timer(visibility=True).start()
 ```
 
-#### ⚠️ Important Warning
+# ⚠️ Important Warning
 
 **Attention:** *Alarm* and *HourGlass* classes use `multiprocessing`, which is a native Python package whose documentation can be found [here](https://docs.python.org/3/library/multiprocessing.html). Due to its process-based parallelism, there are a few things you **must do** to ensure that everything's fine with your code. First of all, you should protect its execution by checking `__name__`:
 
