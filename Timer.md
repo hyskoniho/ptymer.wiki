@@ -83,7 +83,7 @@ When dealing with context managers or decorators, the use of the `start()` and `
 
 ## Comparisons and Real-world Impact
 
-The `Timer` class from the PTymer project is a robust tool for runtime performance analysis. In a real development environment, it becomes indispensable for comparative evaluation of different approaches or implementations of the same process. This is particularly useful in situations where multiple solutions are possible and a decision must be made based on reliable performance metrics.
+The `Timer` class is a robust tool for runtime performance analysis. In a real development environment, it becomes indispensable for comparative evaluation of different approaches or implementations of the same process. This is particularly useful in situations where multiple solutions are possible and a decision must be made based on reliable performance metrics.
 
 ### Comparative Analysis with Timer
 
