@@ -1,4 +1,4 @@
-# Getting PTymer installed
+# Installing PTymer
 
 You can easily install PTymer with Python's default package installer (pip on Windows, pip3 on Linux/MacOS):
 
