@@ -38,7 +38,7 @@ Example of use with these parameters:
 my_timer = Timer(visibility=True)
 ```
 
-## Marking and Time Management Functions
+## Time Management and Marking Functions
 
 The Timer class offers functions to start, stop, and mark specific times during execution:
 
