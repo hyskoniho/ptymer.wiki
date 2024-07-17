@@ -18,7 +18,7 @@ With the class imported, you can create an instance of Alarm:
 my_alarm = Alarm()
 ```
 
-This instance is now ready to be started and used to measure the execution time of any code block.
+This instance is now ready to be started and used to execute its target in expected schedules
 
 <br></br>
 
