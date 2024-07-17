@@ -2,6 +2,8 @@
 
 The `HourGlass()` is a class that functions as a countdown timer, allowing users to create a timer that can be configured, controlled, and used to perform specific actions after a certain period of time. Its main feature is the use of parallelism for uninterrupted counting.
 
+<br></br>
+
 ## Implementation and Initial Use
 
 To implement the **HourGlass** class in your project, you should start by importing it from the PTymer module:
@@ -18,6 +20,8 @@ my_hg = HourGlass()
 
 Before starting the countdown, you must pay attention to its parameters. 
 
+<br></br>
+
 ## Parameters and Customization
 
 The HourGlass class accepts a few parameters that allow customization according to the user's needs and preferences. The parameters are as follows:
@@ -33,7 +37,10 @@ Example of use with these parameters:
 my_hg = HourGlass(seconds=60, visibility=True, target=print, args=('Hello World!',), persist=True)
 ```
 
+<br></br>
+
 ## Parallelism
+
 Don't forget to protect the execution of your code when dealing with the parallel processing of the `multiprocessing`:
 ```python
 def foo():
@@ -43,6 +50,8 @@ if __name__ == '__main__':
     # rest of your code here
 ```
 You can read more about the effects of parallelism [here](https://github.com/hyskoniho/ptymer/wiki/Handling-Parallelism).
+
+<br></br>
 
 ## Time Management and Exhibition Functions
 
@@ -66,6 +75,8 @@ pid = my_hg.get_pid()  # PID of the parallel process for control
 # More code
 my_hg.stop()  # Stops the HourGlass and returns the total time
 ```
+
+<br></br>
 
 ## Comparisons and Real-world Impact
 
