@@ -1,6 +1,8 @@
 I make a point to reinforce that the `HourGlass` and `Alarm` classes utilize parallel processes from the `multiprocessing` package. If you want to deeply understand how parallelism works, I strongly recommend taking a look at the [official documentation](https://docs.python.org/3/library/multiprocessing.html).
 Furthermore, there are some precautions that need to be highlighted here to deal with potential issues arising from parallelism:
 
+<br></br>
+
 ### Avoid Global State
 Global variables may not be shared between processes, leading to inconsistent states, because each process has its own separate memory space. You should use shared memory objects from the multiprocessing module, such as `Value` or `Array`, to share data between processes:
 
@@ -37,6 +39,8 @@ if __name__ == '__main__':
 Additionally, using `days.get_lock()` ensures that only one process at a time can execute the block of code that increments `days.value`, preventing race conditions and ensuring the integrity of the shared value in case the function is accessed from multiple `Alarm` instances or processes.
 Moreover, `multiprocessing`'s **Value** and **Array** use `ctypes`, which means you may encounter some challenges fitting your variables. More information can be found [here](https://superfastpython.com/multiprocessing-shared-ctypes-in-python/).
 
+<br></br>
+
 ### Use `if __name__ == "__main__":` Guard
 Failing to use this guard can lead to the script being executed multiple times, causing issues such as spawning excessive processes. This is because the default process starting method in Windows is `spawn`, which initiates a completely new Python interpreter process and re-imports the module containing the multiprocessing code. As a result, it executes the entire module from the top.
 Here's how to implement it, using `foo()` as an example:
@@ -51,6 +55,8 @@ if __name__ = '__main__':
     foo()
     # rest of your code
 ```
+
+<br></br>
 
 ### Errors and Return Handling
 Errors or returns from child processes may not be propagated to the parent process. Therefore, it's highly recommended to implement shared value validations to handle these callbacks.
@@ -77,6 +83,8 @@ if __name__ == '__main__':
     # Handle the result
     print("Result from child process:", return_var.value)
 ```
+
+<br></br>
 
 ### Resource Management and Graceful Shutdown
 Processes consume system resources such as memory and file handles. Be mindful of the number of processes your system can handle and ensure proper process termination. We definitely don't want this to happen:
