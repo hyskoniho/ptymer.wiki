@@ -2,6 +2,8 @@
 
 The `Alarm()` is a class that functions as an alarm, allowing the user to define a collection of times at which specific actions will be executed, also operating in parallelism.
 
+<br></br>
+
 ## Implementation and Initial Use
 
 To implement the **Alarm** class in your project, you should start by importing it from the PTymer module:
@@ -18,6 +20,8 @@ my_alarm = Alarm()
 
 This instance is now ready to be started and used to measure the execution time of any code block.
 
+<br></br>
+
 ## Objectives and Benefits
 
 The purpose of the Alarm class is to provide an intuitive interface for time-based operations and scheduling. This is essential for:
@@ -26,6 +30,8 @@ The purpose of the Alarm class is to provide an intuitive interface for time-bas
 - Automating tests or other recurring operations.
 - Executing actions at specific times.
 - Managing tasks that need to be executed at specific times.
+
+<br></br>
 
 ## Parameters and Customization
 
@@ -41,6 +47,8 @@ Example of use with these parameters:
 ```python
 my_timer = Alarm(schedules=['10:00:00', '12:30:00'], target=print, args=('Hello World!',), visibility=True)
 ```
+
+<br></br>
 
 ## Functions and Usage
 
@@ -60,6 +68,8 @@ my_timer.stop()  # Stops the Alarm
 
 Additionally, your code can be kept on standby to only perform scheduled actions. The main process will remain active as long as there are alarms in the list, although it acts asynchronously with the Alarm.
 
+<br></br>
+
 ## Parallelism
 Don't forget to protect the execution of your code when dealing with the parallel processing of the multiprocessing:
 
@@ -72,6 +82,8 @@ if __name__ == '__main__':
     # rest of your code
 ```
 You can read more about the effects of parallelism [here](https://github.com/hyskoniho/ptymer/wiki/Handling-Parallelism).
+
+<br></br>
 
 ## Real-world Impact
 
