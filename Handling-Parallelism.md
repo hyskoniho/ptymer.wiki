@@ -36,7 +36,10 @@ def add_count(days):
 if __name__ == '__main__':
     al = Alarm(target=add_count, args=(days,), schedules=['10:00:00'], persist=True)
 ```
-Additionally, using `days.get_lock()` ensures that only one process at a time can execute the block of code that increments `days.value`, preventing race conditions and ensuring the integrity of the shared value in case the function is accessed from multiple `Alarm` instances or processes.
+Additionally, using `days.get_lock()` ensures that only one process at a time can execute the block of code that increments `days.value`, preventing race conditions and ensuring the integrity of the shared value in case the function is accessed from multiple `Alarm` instances or processes. Here are some useful links:
+- [StackOverflow](https://stackoverflow.com/questions/17377426/shared-variable-in-pythons-multiprocessing)
+- [Eli Bendersky](https://eli.thegreenplace.net/2012/01/04/shared-counter-with-pythons-multiprocessing)
+
 Moreover, `multiprocessing`'s **Value** and **Array** use `ctypes`, which means you may encounter some challenges fitting your variables. More information can be found [here](https://superfastpython.com/multiprocessing-shared-ctypes-in-python/).
 
 <br></br>
