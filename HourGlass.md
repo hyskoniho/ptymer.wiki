@@ -62,6 +62,7 @@ The HourGlass class offers functions to start, stop, and mark specific times dur
 - `get_pid()`: Returns an int value related to the parallel process identifier.
 - `remaining_time()`: Returns a string in the format HH:MM:SS.ms of the remaining time.
 - `remaining_seconds()`: Returns an int with the remaining time converted to seconds.
+- `is_active()`: Returns a boolean value according to its status.
 
 Example usage of the functions:
 
