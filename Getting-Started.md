@@ -11,6 +11,8 @@ This also might install its dependencies, but you can install them manually too:
 - [python-dateutil](https://pypi.org/project/python-dateutil/)
 - [six](https://pypi.org/project/six/)
 
+<br></br>
+
 # Starting with classes
 
 PTymer's `Timer`, `HourGlass`, and `Alarm` are **classes**, which means you must instantiate them before use. They're quite simple but have many particularities, and you should be aware of them. Here are more examples of simple usage:
@@ -66,6 +68,8 @@ All of these classes allow you to instantiate and start them in one line also:
 import ptymer
 tm = ptymer.Timer(visibility=True).start()
 ```
+
+<br></br>
 
 # ⚠️ Important Warning
 
