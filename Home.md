@@ -46,10 +46,11 @@ These are just a few examples of what you can do with PTymer. Explore the docume
 <br></br>
 
 ## Principal Content
-- 📖 [Getting started]()
-- ⏱️ [Timer]()
-- ⏳ [HourGlass]()
-- ⏰ [Alarm]()
+- 📖 [Getting Started](https://github.com/hyskoniho/ptymer/wiki/Getting-Started)
+- ⏱️ [Timer](https://github.com/hyskoniho/ptymer/wiki/Timer)
+- ⏳ [HourGlass](https://github.com/hyskoniho/ptymer/wiki/HourGlass)
+- ⏰ [Alarm](https://github.com/hyskoniho/ptymer/wiki/Alarm)
+- ⚠️ [Handling Parallelism](https://github.com/hyskoniho/ptymer/wiki/Handling-Parallelism)
 
 <br></br>
 
