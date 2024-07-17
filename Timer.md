@@ -2,6 +2,8 @@
 
 The `Timer` class is a tool designed to measure the execution time of code blocks in Python, offering a practical and precise way to evaluate the performance of different parts of an application. It is particularly useful in development scenarios where efficiency and speed are critical, such as in high-performance systems or code optimization processes.
 
+<br></br>
+
 ## Implementation and Initial Use
 
 To implement the **Timer** class in your project, you should start by importing it from the PTymer module:
@@ -18,6 +20,8 @@ my_timer = Timer()
 
 This instance is now ready to be started and used to measure the execution time of any code block.
 
+<br></br>
+
 ## Objectives and Benefits
 
 The purpose of the Timer class is to provide an intuitive interface for timing operations. This is essential for:
@@ -26,6 +30,8 @@ The purpose of the Timer class is to provide an intuitive interface for timing o
 - Comparing the efficiency of different algorithms.
 - Monitoring API response times.
 - Performing code benchmarking.
+
+<br></br>
 
 ## Parameters and Customization
 
@@ -37,6 +43,8 @@ Example of use with these parameters:
 ```python
 my_timer = Timer(visibility=True)
 ```
+
+<br></br>
 
 ## Time Management and Marking Functions
 
@@ -61,6 +69,8 @@ my_timer.list_marks()  # Returns the marks made
 my_timer.stop()  # Stops the Timer and returns the total time
 ```
 
+<br></br>
+
 ## Context Managers and Decorators
 
 One of the most powerful features of the Timer class is its flexibility and ability to also function as a context manager, allowing the use of the `with` syntax for automatic time management:
@@ -81,6 +91,8 @@ def my_function():
 ```
 
 When dealing with context managers or decorators, the use of the `start()` and `stop()` methods becomes unnecessary.
+
+<br></br>
 
 ## Comparisons and Real-world Impact
 
