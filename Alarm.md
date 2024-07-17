@@ -56,6 +56,8 @@ The Alarm class only offers functions to start and stop:
 
 - `start()`: Starts the Alarm.
 - `stop()`: Stops the Alarm.
+- `remaining_seconds()`: Returns an int with the remaining time converted to seconds.
+- `is_active()`: Returns a boolean value according to its status.
 
 Simple usage of the functions:
 
