@@ -27,10 +27,9 @@ Before starting the countdown, you must pay attention to its parameters.
 The HourGlass class accepts a few parameters that allow customization according to the user's needs and preferences. The parameters are as follows:
 
 - `visibility`: A **boolean** flag for the HourGlass, defines whether there will be visible output from the class steps. It is set to `False` by default.
-- `seconds`: Can be int or float and defines the total time of the timer.
+- `seconds`: Can be **int** or **float** and defines the total time of the timer.
 - `target`: Represents the function to be executed at the end of the countdown.
 - `args`: If a function is to be executed at the end of the countdown, this parameter should contain a **tuple** with the arguments.
-- `persist`: A **boolean** parameter that determines if the timer should continue running if the main code terminates (either expectedly or unexpectedly). By default, it is set to `False`.
 
 Example of use with these parameters:
 ```python
@@ -59,10 +58,6 @@ The HourGlass class offers functions to start, stop, and mark specific times dur
 
 - `start()`: Starts the HourGlass.
 - `stop()`: Stops the HourGlass.
-- `get_pid()`: Returns an int value related to the parallel process identifier.
-- `remaining_time()`: Returns a string in the format HH:MM:SS.ms of the remaining time.
-- `remaining_seconds()`: Returns an int with the remaining time converted to seconds.
-- `is_active()`: Returns a boolean value according to its status.
 
 Example usage of the functions:
 
@@ -70,12 +65,19 @@ Example usage of the functions:
 my_hg = HourGlass(seconds=60, visibility=True)
 my_hg.start()
 # Code to be timed
-secs = my_hg.remaining_seconds()  # Time in seconds
-time = my_hg.remaining_time()  # Time in datetime.time format
-pid = my_hg.get_pid()  # PID of the parallel process for control
 # More code
 my_hg.stop()  # Stops the HourGlass and returns the total time
 ```
+
+<br></br>
+
+## Post-initialized Attributes
+Once started, you can access these values:
+
+- `status`: Returns a **boolean** value according to its status.
+- `remaining_time`: Returns a **timedelta** object (HH:MM:SS.ms) of the remaining time.
+- `remaining_seconds`: Returns an **int** or **float** with the remaining time converted to seconds.
+- `pid`: Returns an **int** value related to the parallel process identifier.
 
 <br></br>
 
