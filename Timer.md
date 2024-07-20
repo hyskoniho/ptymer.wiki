@@ -52,9 +52,9 @@ The Timer class offers functions to start, stop, and mark specific times during 
 
 - `start()`: Starts the Timer.
 - `stop()`: Stops the Timer and returns the elapsed time.
+- `restart():` It cleans Timer's marks and reset the starting time.
 - `mark(str)`: Marks a specific point in time without stopping the Timer. Can include an optional observation string for that mark.
-- `show()`: Displays the elapsed time since the Timer started, without stopping its execution.
-- `list_marks()`: Returns a dictionary containing all the marks made on the Timer.
+    - If visibility is enabled, mark method will print the elapsed time and the time diff since the last mark made
 
 Example usage of the functions:
 
@@ -62,12 +62,18 @@ Example usage of the functions:
 my_timer = Timer(visibility=True)
 my_timer.start()
 # Code to be timed
-my_timer.show()  # Shows the elapsed time
 my_timer.mark('First mark!')  # Marks a point in time
-my_timer.list_marks()  # Returns the marks made
 # More code
 my_timer.stop()  # Stops the Timer and returns the total time
 ```
+
+<br></br>
+
+## Post-initialized Attributes
+Once started, you can access these values:
+- `status`: A boolean value representing the current mode. Returns True if active or False if inactive
+- `current_time`: An object of type **timedelta** with the elapsed time since the Timer started
+- `marks`: Returns a list with the marks made, containing the time and the note, if any ([**timedelta**, **str**])
 
 <br></br>
 
