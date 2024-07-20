@@ -58,6 +58,7 @@ The HourGlass class offers functions to start, stop, and mark specific times dur
 
 - `start()`: Starts the HourGlass.
 - `stop()`: Stops the HourGlass.
+- `wait()`: Freezes the main process while waiting for the Alarm process to terminate.
 
 Example usage of the functions:
 
