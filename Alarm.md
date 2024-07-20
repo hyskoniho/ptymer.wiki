@@ -41,7 +41,7 @@ The Alarm class receives the following parameters:
 - `schedules`: A **list** containing the times, as **strings** or **datetime** objects, when the alarm will be triggered.
 - `target`: The function to be executed when the alarm is triggered.
 - `args`: A **tuple** containing arguments for the alarm function.
-- `persist`: A **boolean** parameter that determines whether the alarm will remove the times from the list after action or persistently keep them.
+- `keep_schedules`: A **boolean** parameter that determines whether the alarm will remove the times from the list after action or persistently keep them.
 
 Example of use with these parameters:
 ```python
@@ -56,8 +56,8 @@ The Alarm class only offers functions to start and stop:
 
 - `start()`: Starts the Alarm.
 - `stop()`: Stops the Alarm.
-- `remaining_seconds()`: Returns an int with the remaining time converted to seconds.
-- `is_active()`: Returns a boolean value according to its status.
+- `wait()`: Freezes the main process while waiting for the Alarm process to terminate.
+
 
 Simple usage of the functions:
 
@@ -69,6 +69,14 @@ my_timer.stop()  # Stops the Alarm
 ```
 
 Additionally, your code can be kept on standby to only perform scheduled actions. The main process will remain active as long as there are alarms in the list, although it acts asynchronously with the Alarm.
+
+<br></br>
+
+## Post-initialized Attributes
+Once started, you can access these values:
+
+- `status`: Returns a **boolean** value according to its status.
+- `pid`: Returns an **int** value related to the parallel process identifier.
 
 <br></br>
 
